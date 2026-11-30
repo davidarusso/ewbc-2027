@@ -70,6 +70,13 @@ body {
   color: #000000 !important;
 }
 
+/* Harmonise table font size with running text and remove borders */
+.page__content table {
+  width: auto !important;
+  font-size: 1em !important; /* matches standard paragraph font size */
+  line-height: 1.5;
+}
+
 /* Remove horizontal row dividers and borders from Markdown tables */
 .page__content table,
 .page__content thead,

@@ -16,12 +16,12 @@ permalink: /program/
 
 ## Thematic Sessions
 
-| **Genomes, Phylogeny and Evolution** |
-| **Cell Structure and Development** |
-| **Metabolism and Bioenergetics** |
-| **Regulation, Signaling and Cellular Dynamics** |
-| **Ecology and Biogeochemistry** |
-| **Biotechnology and Synthetic Biology** |
+| Genomes, Phylogeny and Evolution |
+| Cell Structure and Development |
+| Metabolism and Bioenergetics |
+| Regulation, Signaling and Cellular Dynamics |
+| Ecology and Biogeochemistry |
+| Biotechnology and Synthetic Biology |
 
 ## Scientific Program
 

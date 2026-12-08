@@ -11,9 +11,10 @@ permalink: /program/
 | **Amel Latifi** | Aix-Marseille University, CNRS, Laboratoire de Chimie Bactérienne, France |
 | **María Agustina Domínguez-Martín** | University of Córdoba, Spain |
 | **Roman Sobotka** | Institute of Microbiology, Czech Academy of Sciences, Czech Republic |
-[| **Karl Forchhammer (Laudatio)** | Eberhard Karls University Tübingen, Germany |]: #
-[| **Martin Hagemann (Laudatio)** | University of Rostock, Germany |]: #
-
+<!--
+| **Karl Forchhammer (Laudatio)** | Eberhard Karls University Tübingen, Germany |
+| **Martin Hagemann (Laudatio)** | University of Rostock, Germany |
+-->
 ## Thematic Sessions
 
 | Genomes, Phylogeny and Evolution |
